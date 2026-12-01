@@ -1,31 +1,31 @@
 {
   "nightly": {
     "debug": {
-      "versionCode": 605160403,
-      "versionName": "12.0.0-alpha3-16-g971cc92-nightly",
+      "versionCode": 605160404,
+      "versionName": "12.0.0-alpha3st2-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-debug.apk",
-      "changelog": "test(event): cover expiry, Cloudflare fallback, and route recovery\n\nVerify the expiry boundary, restoration of a renewed Event endpoint, and proxy URL handling.",
+      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
       "force": false
     },
     "release": {
-      "versionCode": 605160403,
-      "versionName": "12.0.0-alpha3-16-g971cc92-nightly",
+      "versionCode": 605160404,
+      "versionName": "12.0.0-alpha3st2-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-release.apk",
-      "changelog": "test(event): cover expiry, Cloudflare fallback, and route recovery\n\nVerify the expiry boundary, restoration of a renewed Event endpoint, and proxy URL handling.",
+      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
       "force": false
     },
     "privacyDebug": {
-      "versionCode": 605160403,
-      "versionName": "12.0.0-alpha3-16-g971cc92-nightly",
+      "versionCode": 605160404,
+      "versionName": "12.0.0-alpha3st2-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-debug.apk",
-      "changelog": "test(event): cover expiry, Cloudflare fallback, and route recovery\n\nVerify the expiry boundary, restoration of a renewed Event endpoint, and proxy URL handling.",
+      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
       "force": false
     },
     "privacyRelease": {
-      "versionCode": 605160403,
-      "versionName": "12.0.0-alpha3-16-g971cc92-nightly",
+      "versionCode": 605160404,
+      "versionName": "12.0.0-alpha3st2-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-release.apk",
-      "changelog": "test(event): cover expiry, Cloudflare fallback, and route recovery\n\nVerify the expiry boundary, restoration of a renewed Event endpoint, and proxy URL handling.",
+      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
       "force": false
     }
   },
