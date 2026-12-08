@@ -1,31 +1,31 @@
 {
   "nightly": {
     "debug": {
-      "versionCode": 605160404,
-      "versionName": "12.0.0-alpha3st2-nightly",
+      "versionCode": 605160405,
+      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-debug.apk",
-      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
+      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
       "force": false
     },
     "release": {
-      "versionCode": 605160404,
-      "versionName": "12.0.0-alpha3st2-nightly",
+      "versionCode": 605160405,
+      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-release.apk",
-      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
+      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
       "force": false
     },
     "privacyDebug": {
-      "versionCode": 605160404,
-      "versionName": "12.0.0-alpha3st2-nightly",
+      "versionCode": 605160405,
+      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-debug.apk",
-      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
+      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
       "force": false
     },
     "privacyRelease": {
-      "versionCode": 605160404,
-      "versionName": "12.0.0-alpha3st2-nightly",
+      "versionCode": 605160405,
+      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-release.apk",
-      "changelog": "ci: send full changelog to releases and as a Telegram file\n\nDrop the 1000-character truncation. GitLab releases and pre-releases read changelog.txt in full; Telegram keeps short changelogs as the caption and sends longer ones as a .txt document.",
+      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
       "force": false
     }
   },
