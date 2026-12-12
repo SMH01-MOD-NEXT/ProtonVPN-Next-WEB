@@ -1,31 +1,31 @@
 {
   "nightly": {
     "debug": {
-      "versionCode": 605160405,
-      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
+      "versionCode": 605160422,
+      "versionName": "12.0.0-alpha3st2-18-g66f2afc-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-debug.apk",
-      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
+      "changelog": "test(netshield): cover retired sources and partial list updates",
       "force": false
     },
     "release": {
-      "versionCode": 605160405,
-      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
+      "versionCode": 605160422,
+      "versionName": "12.0.0-alpha3st2-18-g66f2afc-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-release.apk",
-      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
+      "changelog": "test(netshield): cover retired sources and partial list updates",
       "force": false
     },
     "privacyDebug": {
-      "versionCode": 605160405,
-      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
+      "versionCode": 605160422,
+      "versionName": "12.0.0-alpha3st2-18-g66f2afc-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-debug.apk",
-      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
+      "changelog": "test(netshield): cover retired sources and partial list updates",
       "force": false
     },
     "privacyRelease": {
-      "versionCode": 605160405,
-      "versionName": "12.0.0-alpha3st2-1-g2f8ce81-nightly",
+      "versionCode": 605160422,
+      "versionName": "12.0.0-alpha3st2-18-g66f2afc-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-release.apk",
-      "changelog": "build: bump AGP to 9.6.0-alpha07 and update URL\n\nUpdate Android Gradle Plugin and switch to the new domain for the endpoint.",
+      "changelog": "test(netshield): cover retired sources and partial list updates",
       "force": false
     }
   },
