@@ -1,31 +1,31 @@
 {
   "nightly": {
     "debug": {
-      "versionCode": 605160423,
-      "versionName": "12.0.0-alpha3st2-19-ga17aa19-nightly",
+      "versionCode": 605160432,
+      "versionName": "12.0.0-alpha3st2-28-g36e1c5c-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-debug.apk",
-      "changelog": "fix: follow the new FreeIPAPI endpoint\n\nfreeipapi.com/api/json now answers 307 to free.freeipapi.com/api/v1/json.\nRedirects are not followed, so FreeIPAPI failed both as an IP service and\nfor custom server locations. Point both lookups at the new endpoint; the\nresponse keys (ipAddress, countryCode) are unchanged.",
+      "changelog": "feat: optional AmneziaWG parameters for the proxy chain endpoint",
       "force": false
     },
     "release": {
-      "versionCode": 605160423,
-      "versionName": "12.0.0-alpha3st2-19-ga17aa19-nightly",
+      "versionCode": 605160432,
+      "versionName": "12.0.0-alpha3st2-28-g36e1c5c-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-standard-release.apk",
-      "changelog": "fix: follow the new FreeIPAPI endpoint\n\nfreeipapi.com/api/json now answers 307 to free.freeipapi.com/api/v1/json.\nRedirects are not followed, so FreeIPAPI failed both as an IP service and\nfor custom server locations. Point both lookups at the new endpoint; the\nresponse keys (ipAddress, countryCode) are unchanged.",
+      "changelog": "feat: optional AmneziaWG parameters for the proxy chain endpoint",
       "force": false
     },
     "privacyDebug": {
-      "versionCode": 605160423,
-      "versionName": "12.0.0-alpha3st2-19-ga17aa19-nightly",
+      "versionCode": 605160432,
+      "versionName": "12.0.0-alpha3st2-28-g36e1c5c-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-debug.apk",
-      "changelog": "fix: follow the new FreeIPAPI endpoint\n\nfreeipapi.com/api/json now answers 307 to free.freeipapi.com/api/v1/json.\nRedirects are not followed, so FreeIPAPI failed both as an IP service and\nfor custom server locations. Point both lookups at the new endpoint; the\nresponse keys (ipAddress, countryCode) are unchanged.",
+      "changelog": "feat: optional AmneziaWG parameters for the proxy chain endpoint",
       "force": false
     },
     "privacyRelease": {
-      "versionCode": 605160423,
-      "versionName": "12.0.0-alpha3st2-19-ga17aa19-nightly",
+      "versionCode": 605160432,
+      "versionName": "12.0.0-alpha3st2-28-g36e1c5c-nightly",
       "url": "https://r2.protonnext.qzz.io/VPN-Next-TEST/app-nightly-privacy-release.apk",
-      "changelog": "fix: follow the new FreeIPAPI endpoint\n\nfreeipapi.com/api/json now answers 307 to free.freeipapi.com/api/v1/json.\nRedirects are not followed, so FreeIPAPI failed both as an IP service and\nfor custom server locations. Point both lookups at the new endpoint; the\nresponse keys (ipAddress, countryCode) are unchanged.",
+      "changelog": "feat: optional AmneziaWG parameters for the proxy chain endpoint",
       "force": false
     }
   },
